@@ -60,6 +60,9 @@
             background-color: #000000;
             color: #ffffff;
         }
+        section[id] {
+            scroll-margin-top: 6rem;
+        }
         .yellow-box {
             box-shadow: 0 0 15px rgba(246, 178, 56, 0.15);
             transition: box-shadow 0.3s ease, transform 0.3s ease;
@@ -218,7 +221,7 @@
                         En Stock
                     </div>
                     <h3 class="text-2xl font-bold mb-2 text-proYellow">Entrega Inmediata</h3>
-                    <p class="text-white text-lg font-semibold mb-6">Maleta Estándar (73 cm x 49 cm x 13 cm)</p>
+                    <p class="text-white text-lg font-semibold mb-6">Maleta Estándar (76 x 52 x 15 cms)</p>
                     
                     <div class="mb-6 rounded-lg overflow-hidden border border-gray-700">
                         <img src="estandar.jpg" alt="Maleta Estándar de Entrega Inmediata" class="w-full object-cover">
@@ -240,7 +243,7 @@
                     </ul>
                     
                     <div class="mb-6">
-                        <span class="text-4xl font-extrabold text-white">$450.000</span>
+                        <span class="text-4xl font-extrabold text-white">$500.000</span>
                         <span class="text-gray-400 font-medium ml-1">COP</span>
                     </div>
                     
@@ -283,6 +286,28 @@
         </div>
     </section>
 
+    <!-- TRABAJOS CON LOGOS PERSONALIZADOS -->
+    <section id="trabajos" aria-labelledby="titulo-trabajos" class="py-20 bg-proDark border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <p class="text-proYellow text-sm font-bold uppercase tracking-wider mb-3">Hechas para llevar tu marca</p>
+                <h2 id="titulo-trabajos" class="text-3xl font-extrabold text-white sm:text-4xl">Trabajos con logos personalizados</h2>
+                <div class="mt-4 w-24 h-1 bg-proYellow mx-auto rounded-full"></div>
+                <p class="mt-6 text-gray-400 text-lg">Conoce algunas de las maletas que hemos realizado con los logos de nuestros clientes. Tu equipo protegido y tu identidad en cada detalle.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <a href="logos%201.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto de maletas con logos de DJ Guarni, Diego Moreno y Bola Music" class="block rounded-2xl overflow-hidden border border-gray-700 bg-white yellow-box focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-proYellow">
+                    <img src="logos%201.png" alt="Maletas Proforrox personalizadas con logos de DJ Guarni, Diego Moreno y Bola Music" width="500" height="500" loading="lazy" decoding="async" class="w-full aspect-square object-contain">
+                </a>
+                <a href="logos%202.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto de maletas con logos de DJ Cuero y Mr. Mauro Showman" class="block rounded-2xl overflow-hidden border border-gray-700 bg-white yellow-box focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-proYellow">
+                    <img src="logos%202.png" alt="Maletas Proforrox con logos personalizados de DJ Cuero y Mr. Mauro Showman" width="500" height="500" loading="lazy" decoding="async" class="w-full aspect-square object-contain">
+                </a>
+                <a href="logos%203.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar foto de maletas con logos de Armin van Buuren y Pioneer DJ" class="block rounded-2xl overflow-hidden border border-gray-700 bg-white yellow-box focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-proYellow">
+                    <img src="logos%203.png" alt="Trabajos de maletas Proforrox con logos de Armin van Buuren y Pioneer DJ" width="500" height="500" loading="lazy" decoding="async" class="w-full aspect-square object-contain">
+                </a>
+            </div>
+        </div>
+    </section>
     <!-- 3. CARACTERÍSTICAS -->
     <section id="beneficios" class="py-20 bg-proGray border-t border-gray-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -336,6 +361,43 @@
         </div>
     </section>
 
+    <!-- RESEÑAS DE CLIENTES -->
+    <section id="resenas" aria-labelledby="titulo-resenas" class="py-20 bg-proGray border-t border-gray-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <p class="text-proYellow text-sm font-bold uppercase tracking-wider mb-3">La experiencia de nuestros clientes</p>
+                <h2 id="titulo-resenas" class="text-3xl font-extrabold text-white sm:text-4xl">Reseñas y fotos de nuestros clientes</h2>
+                <div class="mt-4 w-24 h-1 bg-proYellow mx-auto rounded-full"></div>
+                <p class="mt-6 text-gray-400 text-lg">Así se ven sus equipos protegidos y estos son algunos de los mensajes que nos comparten al recibir sus maletas.</p>
+                <p class="mt-3 text-gray-400 text-sm">Toca cualquier imagen para verla en tamaño completo.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl mx-auto mb-8">
+                <figure class="bg-proDark rounded-2xl border border-gray-700 overflow-hidden">
+                    <a href="resena-1.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar primera foto de un equipo protegido en su maleta" class="block focus-visible:outline focus-visible:outline-2 focus-visible:outline-proYellow">
+                        <img src="resena-1.png" alt="Foto compartida por un cliente: controlador azul dentro de su maleta con espuma protectora" loading="lazy" decoding="async" class="w-full h-80 sm:h-96 object-contain">
+                    </a>
+                    <figcaption class="px-5 py-4 text-sm text-gray-300 border-t border-gray-800">Equipos protegidos, listos para el próximo evento.</figcaption>
+                </figure>
+                <figure class="bg-proDark rounded-2xl border border-gray-700 overflow-hidden">
+                    <a href="resena-2.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar segunda foto de un equipo protegido en su maleta" class="block focus-visible:outline focus-visible:outline-2 focus-visible:outline-proYellow">
+                        <img src="resena-2.png" alt="Foto compartida por un cliente: controlador negro en una maleta Proforrox con interior acolchado" loading="lazy" decoding="async" class="w-full h-80 sm:h-96 object-contain">
+                    </a>
+                    <figcaption class="px-5 py-4 text-sm text-gray-300 border-t border-gray-800">Protección a la medida para cada equipo.</figcaption>
+                </figure>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl mx-auto items-start">
+                <a href="resena-3.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar reseña de un cliente que confirma la llegada de su maleta" class="block rounded-2xl overflow-hidden border border-gray-700 bg-proDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-proYellow">
+                    <img src="resena-3.png" alt="Mensaje de WhatsApp de un cliente: Buenas noches jefe ya me llegó, muchas gracias" loading="lazy" decoding="async" class="w-full h-auto">
+                </a>
+                <a href="resena-4.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar reseña de agradecimiento por la maleta recibida" class="block rounded-2xl overflow-hidden border border-gray-700 bg-proDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-proYellow">
+                    <img src="resena-4.png" alt="Mensajes de WhatsApp de un cliente agradeciendo y confirmando: Ya recibí la maleta" loading="lazy" decoding="async" class="w-full h-auto">
+                </a>
+                <a href="resena-5.png" target="_blank" rel="noopener noreferrer" aria-label="Ampliar reseña de un cliente satisfecho con el producto y el trabajo" class="block sm:col-span-2 rounded-2xl overflow-hidden border border-gray-700 bg-proDark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-proYellow">
+                    <img src="resena-5.png" alt="Mensaje de WhatsApp de un cliente: He recibido el producto, y está súper bueno, muchísimas gracias por su trabajo" loading="lazy" decoding="async" class="w-full h-auto">
+                </a>
+            </div>
+        </div>
+    </section>
     <!-- 4. ENVÍOS Y MÉTODOS DE PAGO -->
     <section id="envios" class="py-20 bg-proDark border-t border-gray-800">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -392,6 +454,8 @@
                         <li><a href="#" class="text-gray-400 hover:text-proYellow text-sm transition">Inicio</a></li>
                         <li><a href="#opciones" class="text-gray-400 hover:text-proYellow text-sm transition">Modelos y Precios</a></li>
                         <li><a href="#beneficios" class="text-gray-400 hover:text-proYellow text-sm transition">Características</a></li>
+                        <li><a href="#trabajos" class="text-gray-400 hover:text-proYellow text-sm transition">Trabajos personalizados</a></li>
+                        <li><a href="#resenas" class="text-gray-400 hover:text-proYellow text-sm transition">Reseñas de clientes</a></li>
                     </ul>
                 </div>
 
@@ -407,7 +471,7 @@
                 <div>
                     <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Contacto</h4>
                     <ul class="space-y-2 text-sm text-gray-400">
-                        <li class="flex items-start"><i class="fa-solid fa-location-dot mt-1 mr-3 text-proYellow"></i> Bogotá D.C., Colombia</li>
+                        <li class="flex items-start"><i class="fa-solid fa-location-dot mt-1 mr-3 text-proYellow"></i> <span><strong class="text-white block mb-1">Taller Proforrox</strong>Cl. 133 #91 -67, Suba, Bogotá</span></li>
                         <li class="flex items-center"><i class="fa-solid fa-envelope mr-3 text-proYellow"></i> proforrox@gmail.com</li>
                         <li class="flex items-center"><i class="fa-brands fa-whatsapp mr-3 text-proYellow"></i> +57 315 005 2636</li>
                     </ul>
@@ -511,7 +575,7 @@
     <script>
         // Función que registra el inicio de pago y abre el formulario
         function abrirFormularioCompra() {
-            fbq('track', 'InitiateCheckout', {content_name: 'Maleta Estándar', value: 450000, currency: 'COP'});
+            fbq('track', 'InitiateCheckout', {content_name: 'Maleta Estándar', value: 500000, currency: 'COP'});
             openModal('modal-compra');
         }
 
@@ -520,14 +584,14 @@
             event.preventDefault(); // Evita recargar la página
 
             // ---> NUEVA LÍNEA: Dispara el evento de COMPRA en Meta <---
-            fbq('track', 'Purchase', {content_name: 'Maleta Estándar', value: 450000, currency: 'COP'});
+            fbq('track', 'Purchase', {content_name: 'Maleta Estándar', value: 500000, currency: 'COP'});
 
             const nombre = document.getElementById('form-nombre').value;
             const departamento = document.getElementById('form-dep').value;
             const ciudad = document.getElementById('form-ciudad').value;
             const equipo = document.getElementById('form-equipo').value;
 
-            const mensaje = `Hola Proforrox, quiero comprar la maleta estándar de entrega inmediata por $450.000 COP.%0A%0A*Mis datos de envío son:*%0A- Nombre: ${nombre}%0A- Departamento: ${departamento}%0A- Ciudad: ${ciudad}%0A- Equipo: ${equipo}`;
+            const mensaje = `Hola Proforrox, quiero comprar la maleta estándar de entrega inmediata por $500.000 COP.%0A%0A*Mis datos de envío son:*%0A- Nombre: ${nombre}%0A- Departamento: ${departamento}%0A- Ciudad: ${ciudad}%0A- Equipo: ${equipo}`;
 
             const url = `https://wa.me/573150052636?text=${mensaje}`;
 
