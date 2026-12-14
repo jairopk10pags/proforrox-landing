@@ -243,7 +243,7 @@
                     </ul>
                     
                     <div class="mb-6">
-                        <span class="text-4xl font-extrabold text-white">$500.000</span>
+                        <span class="text-4xl font-extrabold text-white">$450.000</span>
                         <span class="text-gray-400 font-medium ml-1">COP</span>
                     </div>
                     
@@ -569,7 +569,7 @@
     <script>
         // Función que registra el inicio de pago y abre el formulario
         function abrirFormularioCompra() {
-            fbq('track', 'InitiateCheckout', {content_name: 'Maleta Estándar', value: 500000, currency: 'COP'});
+            fbq('track', 'InitiateCheckout', {content_name: 'Maleta Estándar', value: 450000, currency: 'COP'});
             openModal('modal-compra');
         }
 
@@ -578,14 +578,14 @@
             event.preventDefault(); // Evita recargar la página
 
             // ---> NUEVA LÍNEA: Dispara el evento de COMPRA en Meta <---
-            fbq('track', 'Purchase', {content_name: 'Maleta Estándar', value: 500000, currency: 'COP'});
+            fbq('track', 'Purchase', {content_name: 'Maleta Estándar', value: 450000, currency: 'COP'});
 
             const nombre = document.getElementById('form-nombre').value;
             const departamento = document.getElementById('form-dep').value;
             const ciudad = document.getElementById('form-ciudad').value;
             const equipo = document.getElementById('form-equipo').value;
 
-            const mensaje = `Hola Proforrox, quiero comprar la maleta estándar de entrega inmediata por $500.000 COP.%0A%0A*Mis datos de envío son:*%0A- Nombre: ${nombre}%0A- Departamento: ${departamento}%0A- Ciudad: ${ciudad}%0A- Equipo: ${equipo}`;
+            const mensaje = `Hola Proforrox, quiero comprar la maleta estándar de entrega inmediata por $450.000 COP.%0A%0A*Mis datos de envío son:*%0A- Nombre: ${nombre}%0A- Departamento: ${departamento}%0A- Ciudad: ${ciudad}%0A- Equipo: ${equipo}`;
 
             const url = `https://wa.me/573150052636?text=${mensaje}`;
 
